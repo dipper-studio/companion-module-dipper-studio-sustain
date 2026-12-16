@@ -1,6 +1,6 @@
 # Handoff: sustain Companion catalog contract
 
-This module is a **pure OSC client** of [sustain](https://github.com/northworks-as/sustain).
+This module is a **pure OSC client** of [sustain](https://sustainapp.music).
 The desktop app owns the OSC API (`docs/osc-api.md`, apiVersion 1). Never invent
 addresses here — ask sustain for a new route first, then wire it.
 

@@ -1,6 +1,6 @@
 {
 	"schemaVersion": 1,
-	"moduleId": "northworks-sustain",
+	"moduleId": "dipper-studio-sustain",
 	"moduleVersion": "0.1.3",
 	"minCompanionVersion": "5.1.0",
 	"actions": [
@@ -1927,7 +1927,7 @@
 			"id": "jump_alt",
 			"name": "Second Jump",
 			"style": {
-				"text": "$(northworks-sustain:jump_alt_label)",
+				"text": "$(dipper-studio-sustain:jump_alt_label)",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
@@ -1968,15 +1968,15 @@
 			"id": "pad_display",
 			"name": "Pad pending (commit)",
 			"style": {
-				"text": "PENDING\\n$(northworks-sustain:pad_pending)\\n▶ $(northworks-sustain:pad_sounding)",
+				"text": "PENDING\\n$(dipper-studio-sustain:pad_pending)\\n▶ $(dipper-studio-sustain:pad_sounding)",
 				"size": "14",
 				"color": 10004202,
 				"bgcolor": 1644825,
 				"kind": "key",
 				"hue": "pad",
 				"caption": "PENDING",
-				"value": "$(northworks-sustain:pad_pending)",
-				"sub": "▶ $(northworks-sustain:pad_sounding)"
+				"value": "$(dipper-studio-sustain:pad_pending)",
+				"sub": "▶ $(dipper-studio-sustain:pad_sounding)"
 			},
 			"actionIds": [
 				"pad_commit"
@@ -2388,14 +2388,14 @@
 			"id": "tap",
 			"name": "Tap tempo",
 			"style": {
-				"text": "TAP\\n$(northworks-sustain:click_bpm)\\nBPM",
+				"text": "TAP\\n$(dipper-studio-sustain:click_bpm)\\nBPM",
 				"size": "14",
 				"color": 6076634,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "click",
 				"caption": "TAP",
-				"value": "$(northworks-sustain:click_bpm)",
+				"value": "$(dipper-studio-sustain:click_bpm)",
 				"sub": "BPM"
 			},
 			"actionIds": [
@@ -2418,7 +2418,7 @@
 				"kind": "meter",
 				"hue": "click",
 				"caption": "Click",
-				"sub": "$(northworks-sustain:gain_click) dB",
+				"sub": "$(dipper-studio-sustain:gain_click) dB",
 				"gauge": true
 			},
 			"actionIds": [
@@ -2441,7 +2441,7 @@
 				"kind": "meter",
 				"hue": "pad",
 				"caption": "Pad",
-				"sub": "$(northworks-sustain:gain_pad) dB",
+				"sub": "$(dipper-studio-sustain:gain_pad) dB",
 				"gauge": true
 			},
 			"actionIds": [
@@ -2464,7 +2464,7 @@
 				"kind": "meter",
 				"hue": "neutral",
 				"caption": "Master",
-				"sub": "$(northworks-sustain:gain_master) dB",
+				"sub": "$(dipper-studio-sustain:gain_master) dB",
 				"gauge": true
 			},
 			"actionIds": [
@@ -2487,7 +2487,7 @@
 				"kind": "meter",
 				"hue": "tracks",
 				"caption": "Tracks",
-				"sub": "$(northworks-sustain:gain_tracks) dB",
+				"sub": "$(dipper-studio-sustain:gain_tracks) dB",
 				"gauge": true
 			},
 			"actionIds": [
@@ -2510,7 +2510,7 @@
 				"kind": "meter",
 				"hue": "tracks",
 				"caption": "Guide",
-				"sub": "$(northworks-sustain:gain_guide) dB",
+				"sub": "$(dipper-studio-sustain:gain_guide) dB",
 				"gauge": true
 			},
 			"actionIds": [
@@ -2675,15 +2675,15 @@
 			"id": "rotary_pad",
 			"name": "Dial: Pad key",
 			"style": {
-				"text": "PAD\\n$(northworks-sustain:pad_pending)\\n▶ $(northworks-sustain:pad_sounding)",
+				"text": "PAD\\n$(dipper-studio-sustain:pad_pending)\\n▶ $(dipper-studio-sustain:pad_sounding)",
 				"size": "14",
 				"color": 10004202,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "pad",
 				"caption": "PAD",
-				"value": "$(northworks-sustain:pad_pending)",
-				"sub": "▶ $(northworks-sustain:pad_sounding)"
+				"value": "$(dipper-studio-sustain:pad_pending)",
+				"sub": "▶ $(dipper-studio-sustain:pad_sounding)"
 			},
 			"actionIds": [
 				"pad_commit",
@@ -2701,15 +2701,15 @@
 			"id": "rotary_tempo",
 			"name": "Dial: Tempo",
 			"style": {
-				"text": "TEMPO\\n$(northworks-sustain:click_bpm)\\n$(northworks-sustain:song_sig)",
+				"text": "TEMPO\\n$(dipper-studio-sustain:click_bpm)\\n$(dipper-studio-sustain:song_sig)",
 				"size": "14",
 				"color": 6076634,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "click",
 				"caption": "TEMPO",
-				"value": "$(northworks-sustain:click_bpm)",
-				"sub": "$(northworks-sustain:song_sig)"
+				"value": "$(dipper-studio-sustain:click_bpm)",
+				"sub": "$(dipper-studio-sustain:song_sig)"
 			},
 			"actionIds": [
 				"tempo_tap",
@@ -2726,15 +2726,15 @@
 			"id": "rotary_browse",
 			"name": "Dial: Song + section (1 col)",
 			"style": {
-				"text": "$(northworks-sustain:song_title)\\n$(northworks-sustain:section_cursor_label)\\n▶ $(northworks-sustain:playing_title) · $(northworks-sustain:section_current_label)",
+				"text": "$(dipper-studio-sustain:song_title)\\n$(dipper-studio-sustain:section_cursor_label)\\n▶ $(dipper-studio-sustain:playing_title) · $(dipper-studio-sustain:section_current_label)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
-				"caption": "$(northworks-sustain:song_title)",
-				"value": "$(northworks-sustain:section_cursor_label)",
-				"sub": "▶ $(northworks-sustain:playing_title) · $(northworks-sustain:section_current_label)"
+				"caption": "$(dipper-studio-sustain:song_title)",
+				"value": "$(dipper-studio-sustain:section_cursor_label)",
+				"sub": "▶ $(dipper-studio-sustain:playing_title) · $(dipper-studio-sustain:section_current_label)"
 			},
 			"actionIds": [
 				"section_commit",
@@ -2752,7 +2752,7 @@
 			"id": "rotary_browse_2col",
 			"name": "Dial: Song + section (2 col)",
 			"style": {
-				"text": "SONG $(northworks-sustain:song_index)\\n$(northworks-sustain:song_title)\\n$(northworks-sustain:section_cued_label)\\nSECTION\\n$(northworks-sustain:section_cursor_label)\\nFOCUS",
+				"text": "SONG $(dipper-studio-sustain:song_index)\\n$(dipper-studio-sustain:song_title)\\n$(dipper-studio-sustain:section_cued_label)\\nSECTION\\n$(dipper-studio-sustain:section_cursor_label)\\nFOCUS",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
@@ -2776,15 +2776,15 @@
 			"id": "rotary_song",
 			"name": "Dial: Song",
 			"style": {
-				"text": "SONG $(northworks-sustain:song_index)\\n$(northworks-sustain:song_title)\\n▶ $(northworks-sustain:playing_title)",
+				"text": "SONG $(dipper-studio-sustain:song_index)\\n$(dipper-studio-sustain:song_title)\\n▶ $(dipper-studio-sustain:playing_title)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
-				"caption": "SONG $(northworks-sustain:song_index)",
-				"value": "$(northworks-sustain:song_title)",
-				"sub": "▶ $(northworks-sustain:playing_title)"
+				"caption": "SONG $(dipper-studio-sustain:song_index)",
+				"value": "$(dipper-studio-sustain:song_title)",
+				"sub": "▶ $(dipper-studio-sustain:playing_title)"
 			},
 			"actionIds": [
 				"transport_start",
@@ -2802,14 +2802,14 @@
 			"id": "rotary_view",
 			"name": "Dial: View",
 			"style": {
-				"text": "VIEW\\n$(northworks-sustain:view_label)",
+				"text": "VIEW\\n$(dipper-studio-sustain:view_label)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
 				"caption": "VIEW",
-				"value": "$(northworks-sustain:view_label)"
+				"value": "$(dipper-studio-sustain:view_label)"
 			},
 			"actionIds": [
 				"view_switch",
@@ -2824,14 +2824,14 @@
 			"id": "rotary_level_click",
 			"name": "Dial: Click level",
 			"style": {
-				"text": "CLICK\\n$(northworks-sustain:gain_click) dB",
+				"text": "CLICK\\n$(dipper-studio-sustain:gain_click) dB",
 				"size": "14",
 				"color": 6076634,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "click",
 				"caption": "CLICK",
-				"value": "$(northworks-sustain:gain_click) dB"
+				"value": "$(dipper-studio-sustain:gain_click) dB"
 			},
 			"actionIds": [
 				"mixer_click_mute",
@@ -2848,14 +2848,14 @@
 			"id": "rotary_level_pad",
 			"name": "Dial: Pad level",
 			"style": {
-				"text": "PAD\\n$(northworks-sustain:gain_pad) dB",
+				"text": "PAD\\n$(dipper-studio-sustain:gain_pad) dB",
 				"size": "14",
 				"color": 10004202,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "pad",
 				"caption": "PAD",
-				"value": "$(northworks-sustain:gain_pad) dB"
+				"value": "$(dipper-studio-sustain:gain_pad) dB"
 			},
 			"actionIds": [
 				"mixer_pad_mute",
@@ -2872,14 +2872,14 @@
 			"id": "rotary_level_master",
 			"name": "Dial: Master level",
 			"style": {
-				"text": "MASTER\\n$(northworks-sustain:gain_master) dB",
+				"text": "MASTER\\n$(dipper-studio-sustain:gain_master) dB",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
 				"caption": "MASTER",
-				"value": "$(northworks-sustain:gain_master) dB"
+				"value": "$(dipper-studio-sustain:gain_master) dB"
 			},
 			"actionIds": [
 				"mixer_master_mute",
@@ -2896,14 +2896,14 @@
 			"id": "rotary_level_tracks",
 			"name": "Dial: Tracks level",
 			"style": {
-				"text": "TRACKS\\n$(northworks-sustain:gain_tracks) dB",
+				"text": "TRACKS\\n$(dipper-studio-sustain:gain_tracks) dB",
 				"size": "14",
 				"color": 13342158,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "tracks",
 				"caption": "TRACKS",
-				"value": "$(northworks-sustain:gain_tracks) dB"
+				"value": "$(dipper-studio-sustain:gain_tracks) dB"
 			},
 			"actionIds": [
 				"tracks_mute",
@@ -2920,14 +2920,14 @@
 			"id": "rotary_level_guide",
 			"name": "Dial: Guide level",
 			"style": {
-				"text": "GUIDE\\n$(northworks-sustain:gain_guide) dB",
+				"text": "GUIDE\\n$(dipper-studio-sustain:gain_guide) dB",
 				"size": "14",
 				"color": 13342158,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "tracks",
 				"caption": "GUIDE",
-				"value": "$(northworks-sustain:gain_guide) dB"
+				"value": "$(dipper-studio-sustain:gain_guide) dB"
 			},
 			"actionIds": [
 				"tracks_guide_mute",
@@ -2968,14 +2968,14 @@
 			"id": "fb_focused_title",
 			"name": "FOCUSED title",
 			"style": {
-				"text": "FOCUSED\\n$(northworks-sustain:song_title)",
+				"text": "FOCUSED\\n$(dipper-studio-sustain:song_title)",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "accent",
 				"caption": "FOCUSED",
-				"value": "$(northworks-sustain:song_title)"
+				"value": "$(dipper-studio-sustain:song_title)"
 			},
 			"actionIds": [],
 			"feedbackIds": [],
@@ -2986,15 +2986,15 @@
 			"id": "fb_focused_index",
 			"name": "FOCUSED index",
 			"style": {
-				"text": "FOCUSED #\\n$(northworks-sustain:song_index)\\nof $(northworks-sustain:setlist_song_count)",
+				"text": "FOCUSED #\\n$(dipper-studio-sustain:song_index)\\nof $(dipper-studio-sustain:setlist_song_count)",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "accent",
 				"caption": "FOCUSED #",
-				"value": "$(northworks-sustain:song_index)",
-				"sub": "of $(northworks-sustain:setlist_song_count)"
+				"value": "$(dipper-studio-sustain:song_index)",
+				"sub": "of $(dipper-studio-sustain:setlist_song_count)"
 			},
 			"actionIds": [],
 			"feedbackIds": [],
@@ -3005,14 +3005,14 @@
 			"id": "fb_focused_bpm",
 			"name": "FOCUSED BPM",
 			"style": {
-				"text": "BPM\\n$(northworks-sustain:song_bpm)\\nfocused",
+				"text": "BPM\\n$(dipper-studio-sustain:song_bpm)\\nfocused",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "accent",
 				"caption": "BPM",
-				"value": "$(northworks-sustain:song_bpm)",
+				"value": "$(dipper-studio-sustain:song_bpm)",
 				"sub": "focused"
 			},
 			"actionIds": [],
@@ -3024,14 +3024,14 @@
 			"id": "fb_focused_key",
 			"name": "FOCUSED key",
 			"style": {
-				"text": "KEY\\n$(northworks-sustain:song_key)\\nfocused",
+				"text": "KEY\\n$(dipper-studio-sustain:song_key)\\nfocused",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "accent",
 				"caption": "KEY",
-				"value": "$(northworks-sustain:song_key)",
+				"value": "$(dipper-studio-sustain:song_key)",
 				"sub": "focused"
 			},
 			"actionIds": [],
@@ -3043,14 +3043,14 @@
 			"id": "fb_focused_sig",
 			"name": "FOCUSED signature",
 			"style": {
-				"text": "SIG\\n$(northworks-sustain:song_sig)\\nfocused",
+				"text": "SIG\\n$(dipper-studio-sustain:song_sig)\\nfocused",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "accent",
 				"caption": "SIG",
-				"value": "$(northworks-sustain:song_sig)",
+				"value": "$(dipper-studio-sustain:song_sig)",
 				"sub": "focused"
 			},
 			"actionIds": [],
@@ -3062,14 +3062,14 @@
 			"id": "fb_focused_bpm_sig",
 			"name": "FOCUSED BPM · sig",
 			"style": {
-				"text": "FOCUSED\\n$(northworks-sustain:song_bpm_sig)",
+				"text": "FOCUSED\\n$(dipper-studio-sustain:song_bpm_sig)",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "accent",
 				"caption": "FOCUSED",
-				"value": "$(northworks-sustain:song_bpm_sig)"
+				"value": "$(dipper-studio-sustain:song_bpm_sig)"
 			},
 			"actionIds": [],
 			"feedbackIds": [],
@@ -3080,15 +3080,15 @@
 			"id": "fb_focused_full",
 			"name": "FOCUSED song",
 			"style": {
-				"text": "FOCUSED\\n$(northworks-sustain:song_title)\\n$(northworks-sustain:song_meta)",
+				"text": "FOCUSED\\n$(dipper-studio-sustain:song_title)\\n$(dipper-studio-sustain:song_meta)",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "accent",
 				"caption": "FOCUSED",
-				"value": "$(northworks-sustain:song_title)",
-				"sub": "$(northworks-sustain:song_meta)"
+				"value": "$(dipper-studio-sustain:song_title)",
+				"sub": "$(dipper-studio-sustain:song_meta)"
 			},
 			"actionIds": [],
 			"feedbackIds": [],
@@ -3099,14 +3099,14 @@
 			"id": "fb_playing_title",
 			"name": "PLAYING title",
 			"style": {
-				"text": "PLAYING\\n$(northworks-sustain:playing_title)",
+				"text": "PLAYING\\n$(dipper-studio-sustain:playing_title)",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "accent",
 				"caption": "PLAYING",
-				"value": "$(northworks-sustain:playing_title)"
+				"value": "$(dipper-studio-sustain:playing_title)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3119,15 +3119,15 @@
 			"id": "fb_playing_index",
 			"name": "PLAYING index",
 			"style": {
-				"text": "PLAYING #\\n$(northworks-sustain:playing_row)\\nof $(northworks-sustain:setlist_song_count)",
+				"text": "PLAYING #\\n$(dipper-studio-sustain:playing_row)\\nof $(dipper-studio-sustain:setlist_song_count)",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "accent",
 				"caption": "PLAYING #",
-				"value": "$(northworks-sustain:playing_row)",
-				"sub": "of $(northworks-sustain:setlist_song_count)"
+				"value": "$(dipper-studio-sustain:playing_row)",
+				"sub": "of $(dipper-studio-sustain:setlist_song_count)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3140,14 +3140,14 @@
 			"id": "fb_playing_bpm",
 			"name": "PLAYING BPM",
 			"style": {
-				"text": "BPM\\n$(northworks-sustain:playing_bpm)\\nplaying",
+				"text": "BPM\\n$(dipper-studio-sustain:playing_bpm)\\nplaying",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "accent",
 				"caption": "BPM",
-				"value": "$(northworks-sustain:playing_bpm)",
+				"value": "$(dipper-studio-sustain:playing_bpm)",
 				"sub": "playing"
 			},
 			"actionIds": [],
@@ -3161,14 +3161,14 @@
 			"id": "fb_playing_key",
 			"name": "PLAYING key",
 			"style": {
-				"text": "KEY\\n$(northworks-sustain:playing_key)\\nplaying",
+				"text": "KEY\\n$(dipper-studio-sustain:playing_key)\\nplaying",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "accent",
 				"caption": "KEY",
-				"value": "$(northworks-sustain:playing_key)",
+				"value": "$(dipper-studio-sustain:playing_key)",
 				"sub": "playing"
 			},
 			"actionIds": [],
@@ -3182,14 +3182,14 @@
 			"id": "fb_playing_sig",
 			"name": "PLAYING signature",
 			"style": {
-				"text": "SIG\\n$(northworks-sustain:playing_sig)\\nplaying",
+				"text": "SIG\\n$(dipper-studio-sustain:playing_sig)\\nplaying",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "accent",
 				"caption": "SIG",
-				"value": "$(northworks-sustain:playing_sig)",
+				"value": "$(dipper-studio-sustain:playing_sig)",
 				"sub": "playing"
 			},
 			"actionIds": [],
@@ -3203,14 +3203,14 @@
 			"id": "fb_playing_bpm_sig",
 			"name": "PLAYING BPM · sig",
 			"style": {
-				"text": "PLAYING\\n$(northworks-sustain:playing_bpm_sig)",
+				"text": "PLAYING\\n$(dipper-studio-sustain:playing_bpm_sig)",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "accent",
 				"caption": "PLAYING",
-				"value": "$(northworks-sustain:playing_bpm_sig)"
+				"value": "$(dipper-studio-sustain:playing_bpm_sig)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3223,15 +3223,15 @@
 			"id": "fb_playing_full",
 			"name": "PLAYING song",
 			"style": {
-				"text": "PLAYING\\n$(northworks-sustain:playing_title)\\n$(northworks-sustain:playing_meta)",
+				"text": "PLAYING\\n$(dipper-studio-sustain:playing_title)\\n$(dipper-studio-sustain:playing_meta)",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "accent",
 				"caption": "PLAYING",
-				"value": "$(northworks-sustain:playing_title)",
-				"sub": "$(northworks-sustain:playing_meta)"
+				"value": "$(dipper-studio-sustain:playing_title)",
+				"sub": "$(dipper-studio-sustain:playing_meta)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3244,14 +3244,14 @@
 			"id": "fb_setlist_name",
 			"name": "Setlist name",
 			"style": {
-				"text": "SETLIST\\n$(northworks-sustain:setlist_name)",
+				"text": "SETLIST\\n$(dipper-studio-sustain:setlist_name)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
 				"caption": "SETLIST",
-				"value": "$(northworks-sustain:setlist_name)"
+				"value": "$(dipper-studio-sustain:setlist_name)"
 			},
 			"actionIds": [],
 			"feedbackIds": [],
@@ -3262,14 +3262,14 @@
 			"id": "fb_setlist_count",
 			"name": "Setlist song count",
 			"style": {
-				"text": "SONGS\\n$(northworks-sustain:setlist_song_count)",
+				"text": "SONGS\\n$(dipper-studio-sustain:setlist_song_count)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
 				"caption": "SONGS",
-				"value": "$(northworks-sustain:setlist_song_count)"
+				"value": "$(dipper-studio-sustain:setlist_song_count)"
 			},
 			"actionIds": [],
 			"feedbackIds": [],
@@ -3280,15 +3280,15 @@
 			"id": "fb_focus_play_mismatch",
 			"name": "Focused vs playing",
 			"style": {
-				"text": "NEXT UP\\n$(northworks-sustain:song_title)\\n▶ $(northworks-sustain:playing_title)",
+				"text": "NEXT UP\\n$(dipper-studio-sustain:song_title)\\n▶ $(dipper-studio-sustain:playing_title)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
 				"caption": "NEXT UP",
-				"value": "$(northworks-sustain:song_title)",
-				"sub": "▶ $(northworks-sustain:playing_title)"
+				"value": "$(dipper-studio-sustain:song_title)",
+				"sub": "▶ $(dipper-studio-sustain:playing_title)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3302,15 +3302,15 @@
 			"id": "fb_current_song",
 			"name": "Current song",
 			"style": {
-				"text": "NOW\\n$(northworks-sustain:playing_title)\\n$(northworks-sustain:playing_meta)",
+				"text": "NOW\\n$(dipper-studio-sustain:playing_title)\\n$(dipper-studio-sustain:playing_meta)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
 				"caption": "NOW",
-				"value": "$(northworks-sustain:playing_title)",
-				"sub": "$(northworks-sustain:playing_meta)"
+				"value": "$(dipper-studio-sustain:playing_title)",
+				"sub": "$(dipper-studio-sustain:playing_meta)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3323,15 +3323,15 @@
 			"id": "fb_focused_song",
 			"name": "Focused song",
 			"style": {
-				"text": "FOCUS\\n$(northworks-sustain:song_title)\\n$(northworks-sustain:song_meta)",
+				"text": "FOCUS\\n$(dipper-studio-sustain:song_title)\\n$(dipper-studio-sustain:song_meta)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
 				"caption": "FOCUS",
-				"value": "$(northworks-sustain:song_title)",
-				"sub": "$(northworks-sustain:song_meta)"
+				"value": "$(dipper-studio-sustain:song_title)",
+				"sub": "$(dipper-studio-sustain:song_meta)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3345,14 +3345,14 @@
 			"id": "fb_section_current",
 			"name": "Current section",
 			"style": {
-				"text": "NOW\\n$(northworks-sustain:section_current_label)",
+				"text": "NOW\\n$(dipper-studio-sustain:section_current_label)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
 				"caption": "NOW",
-				"value": "$(northworks-sustain:section_current_label)"
+				"value": "$(dipper-studio-sustain:section_current_label)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3365,15 +3365,15 @@
 			"id": "fb_section_current_index",
 			"name": "Current section index",
 			"style": {
-				"text": "SECTION #\\n$(northworks-sustain:section_current_index)\\n$(northworks-sustain:section_current_name)",
+				"text": "SECTION #\\n$(dipper-studio-sustain:section_current_index)\\n$(dipper-studio-sustain:section_current_name)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
 				"caption": "SECTION #",
-				"value": "$(northworks-sustain:section_current_index)",
-				"sub": "$(northworks-sustain:section_current_name)"
+				"value": "$(dipper-studio-sustain:section_current_index)",
+				"sub": "$(dipper-studio-sustain:section_current_name)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3386,14 +3386,14 @@
 			"id": "fb_current_song_section",
 			"name": "Current song · section",
 			"style": {
-				"text": "$(northworks-sustain:playing_title)\\n$(northworks-sustain:section_current_label)",
+				"text": "$(dipper-studio-sustain:playing_title)\\n$(dipper-studio-sustain:section_current_label)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
-				"caption": "$(northworks-sustain:playing_title)",
-				"value": "$(northworks-sustain:section_current_label)"
+				"caption": "$(dipper-studio-sustain:playing_title)",
+				"value": "$(dipper-studio-sustain:section_current_label)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3406,14 +3406,14 @@
 			"id": "fb_section_cued",
 			"name": "Cued section",
 			"style": {
-				"text": "CUED\\n$(northworks-sustain:section_cued_label)",
+				"text": "CUED\\n$(dipper-studio-sustain:section_cued_label)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
 				"caption": "CUED",
-				"value": "$(northworks-sustain:section_cued_label)"
+				"value": "$(dipper-studio-sustain:section_cued_label)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3426,14 +3426,14 @@
 			"id": "fb_cued_song_section",
 			"name": "Cued song · section",
 			"style": {
-				"text": "$(northworks-sustain:playing_title)\\n$(northworks-sustain:section_cued_label)\\nCUED",
+				"text": "$(dipper-studio-sustain:playing_title)\\n$(dipper-studio-sustain:section_cued_label)\\nCUED",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
-				"caption": "$(northworks-sustain:playing_title)",
-				"value": "$(northworks-sustain:section_cued_label)",
+				"caption": "$(dipper-studio-sustain:playing_title)",
+				"value": "$(dipper-studio-sustain:section_cued_label)",
 				"sub": "CUED"
 			},
 			"actionIds": [],
@@ -3447,14 +3447,14 @@
 			"id": "fb_section_cursor",
 			"name": "Focused section",
 			"style": {
-				"text": "FOCUS\\n$(northworks-sustain:section_cursor_label)",
+				"text": "FOCUS\\n$(dipper-studio-sustain:section_cursor_label)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
 				"caption": "FOCUS",
-				"value": "$(northworks-sustain:section_cursor_label)"
+				"value": "$(dipper-studio-sustain:section_cursor_label)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3467,14 +3467,14 @@
 			"id": "fb_focused_song_section",
 			"name": "Focused song · section",
 			"style": {
-				"text": "$(northworks-sustain:song_title)\\n$(northworks-sustain:section_cursor_label)",
+				"text": "$(dipper-studio-sustain:song_title)\\n$(dipper-studio-sustain:section_cursor_label)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
-				"caption": "$(northworks-sustain:song_title)",
-				"value": "$(northworks-sustain:section_cursor_label)"
+				"caption": "$(dipper-studio-sustain:song_title)",
+				"value": "$(dipper-studio-sustain:section_cursor_label)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3488,14 +3488,14 @@
 			"id": "fb_section_loop",
 			"name": "Loop state",
 			"style": {
-				"text": "LOOP\\n$(northworks-sustain:section_current_label)",
+				"text": "LOOP\\n$(dipper-studio-sustain:section_current_label)",
 				"size": "14",
 				"color": 13342158,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "tracks",
 				"caption": "LOOP",
-				"value": "$(northworks-sustain:section_current_label)"
+				"value": "$(dipper-studio-sustain:section_current_label)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3508,14 +3508,14 @@
 			"id": "fb_jump_waiting",
 			"name": "Jump waiting",
 			"style": {
-				"text": "JUMP\\n$(northworks-sustain:jump_waiting_label)",
+				"text": "JUMP\\n$(dipper-studio-sustain:jump_waiting_label)",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "accent",
 				"caption": "JUMP",
-				"value": "$(northworks-sustain:jump_waiting_label)"
+				"value": "$(dipper-studio-sustain:jump_waiting_label)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3528,14 +3528,14 @@
 			"id": "fb_jump_alt",
 			"name": "Second Jump timing",
 			"style": {
-				"text": "2ND JUMP\\n$(northworks-sustain:jump_alt_label)",
+				"text": "2ND JUMP\\n$(dipper-studio-sustain:jump_alt_label)",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "accent",
 				"caption": "2ND JUMP",
-				"value": "$(northworks-sustain:jump_alt_label)"
+				"value": "$(dipper-studio-sustain:jump_alt_label)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3548,15 +3548,15 @@
 			"id": "fb_jump_countdown",
 			"name": "Jump countdown",
 			"style": {
-				"text": "JUMP IN\\n$(northworks-sustain:jump_countdown)\\n$(northworks-sustain:jump_waiting_label)",
+				"text": "JUMP IN\\n$(dipper-studio-sustain:jump_countdown)\\n$(dipper-studio-sustain:jump_waiting_label)",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "accent",
 				"caption": "JUMP IN",
-				"value": "$(northworks-sustain:jump_countdown)",
-				"sub": "$(northworks-sustain:jump_waiting_label)"
+				"value": "$(dipper-studio-sustain:jump_countdown)",
+				"sub": "$(dipper-studio-sustain:jump_waiting_label)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3569,14 +3569,14 @@
 			"id": "fb_pad_sounding",
 			"name": "Pad sounding",
 			"style": {
-				"text": "SOUNDING\\n$(northworks-sustain:pad_sounding)\\n▶",
+				"text": "SOUNDING\\n$(dipper-studio-sustain:pad_sounding)\\n▶",
 				"size": "14",
 				"color": 10004202,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "pad",
 				"caption": "SOUNDING",
-				"value": "$(northworks-sustain:pad_sounding)",
+				"value": "$(dipper-studio-sustain:pad_sounding)",
 				"sub": "▶"
 			},
 			"actionIds": [],
@@ -3590,14 +3590,14 @@
 			"id": "fb_pad_pending",
 			"name": "Pad pending",
 			"style": {
-				"text": "PENDING\\n$(northworks-sustain:pad_pending)",
+				"text": "PENDING\\n$(dipper-studio-sustain:pad_pending)",
 				"size": "14",
 				"color": 10004202,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "pad",
 				"caption": "PENDING",
-				"value": "$(northworks-sustain:pad_pending)"
+				"value": "$(dipper-studio-sustain:pad_pending)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3610,14 +3610,14 @@
 			"id": "fb_pad_pair",
 			"name": "Pad sounding → pending",
 			"style": {
-				"text": "PAD\\n$(northworks-sustain:pad_pair)",
+				"text": "PAD\\n$(dipper-studio-sustain:pad_pair)",
 				"size": "14",
 				"color": 10004202,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "pad",
 				"caption": "PAD",
-				"value": "$(northworks-sustain:pad_pair)"
+				"value": "$(dipper-studio-sustain:pad_pair)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3631,14 +3631,14 @@
 			"id": "fb_pad_running",
 			"name": "Pad running",
 			"style": {
-				"text": "PAD\\n$(northworks-sustain:pad_sounding)\\n▶",
+				"text": "PAD\\n$(dipper-studio-sustain:pad_sounding)\\n▶",
 				"size": "14",
 				"color": 10004202,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "pad",
 				"caption": "PAD",
-				"value": "$(northworks-sustain:pad_sounding)",
+				"value": "$(dipper-studio-sustain:pad_sounding)",
 				"sub": "▶"
 			},
 			"actionIds": [],
@@ -3652,15 +3652,15 @@
 			"id": "fb_pad_pending_differs",
 			"name": "Pad change pending",
 			"style": {
-				"text": "CHANGE\\n$(northworks-sustain:pad_pending)\\nfrom $(northworks-sustain:pad_sounding)",
+				"text": "CHANGE\\n$(dipper-studio-sustain:pad_pending)\\nfrom $(dipper-studio-sustain:pad_sounding)",
 				"size": "14",
 				"color": 10004202,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "pad",
 				"caption": "CHANGE",
-				"value": "$(northworks-sustain:pad_pending)",
-				"sub": "from $(northworks-sustain:pad_sounding)"
+				"value": "$(dipper-studio-sustain:pad_pending)",
+				"sub": "from $(dipper-studio-sustain:pad_sounding)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3673,14 +3673,14 @@
 			"id": "fb_click_running",
 			"name": "Click running",
 			"style": {
-				"text": "CLICK\\n$(northworks-sustain:click_bpm)\\nBPM",
+				"text": "CLICK\\n$(dipper-studio-sustain:click_bpm)\\nBPM",
 				"size": "14",
 				"color": 6076634,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "click",
 				"caption": "CLICK",
-				"value": "$(northworks-sustain:click_bpm)",
+				"value": "$(dipper-studio-sustain:click_bpm)",
 				"sub": "BPM"
 			},
 			"actionIds": [],
@@ -3694,14 +3694,14 @@
 			"id": "fb_click_bpm",
 			"name": "Click BPM",
 			"style": {
-				"text": "CLICK BPM\\n$(northworks-sustain:click_bpm)",
+				"text": "CLICK BPM\\n$(dipper-studio-sustain:click_bpm)",
 				"size": "14",
 				"color": 6076634,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "click",
 				"caption": "CLICK BPM",
-				"value": "$(northworks-sustain:click_bpm)"
+				"value": "$(dipper-studio-sustain:click_bpm)"
 			},
 			"actionIds": [],
 			"feedbackIds": [],
@@ -3712,14 +3712,14 @@
 			"id": "fb_accents",
 			"name": "Accents",
 			"style": {
-				"text": "ACCENTS\\n$(northworks-sustain:accents)",
+				"text": "ACCENTS\\n$(dipper-studio-sustain:accents)",
 				"size": "14",
 				"color": 6076634,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "click",
 				"caption": "ACCENTS",
-				"value": "$(northworks-sustain:accents)"
+				"value": "$(dipper-studio-sustain:accents)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3732,14 +3732,14 @@
 			"id": "fb_playing",
 			"name": "Playing",
 			"style": {
-				"text": "PLAYING\\n$(northworks-sustain:playing_title)",
+				"text": "PLAYING\\n$(dipper-studio-sustain:playing_title)",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "accent",
 				"caption": "PLAYING",
-				"value": "$(northworks-sustain:playing_title)"
+				"value": "$(dipper-studio-sustain:playing_title)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3752,14 +3752,14 @@
 			"id": "fb_armed",
 			"name": "Armed",
 			"style": {
-				"text": "ARMED\\n$(northworks-sustain:armed)",
+				"text": "ARMED\\n$(dipper-studio-sustain:armed)",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "accent",
 				"caption": "ARMED",
-				"value": "$(northworks-sustain:armed)"
+				"value": "$(dipper-studio-sustain:armed)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3772,14 +3772,14 @@
 			"id": "fb_armed_reason",
 			"name": "Armed reason",
 			"style": {
-				"text": "LIVE\\n$(northworks-sustain:armed_reason)",
+				"text": "LIVE\\n$(dipper-studio-sustain:armed_reason)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
 				"caption": "LIVE",
-				"value": "$(northworks-sustain:armed_reason)"
+				"value": "$(dipper-studio-sustain:armed_reason)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3792,14 +3792,14 @@
 			"id": "fb_focused_row",
 			"name": "Focused row",
 			"style": {
-				"text": "FOCUS ROW\\n$(northworks-sustain:focused_row)",
+				"text": "FOCUS ROW\\n$(dipper-studio-sustain:focused_row)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
 				"caption": "FOCUS ROW",
-				"value": "$(northworks-sustain:focused_row)"
+				"value": "$(dipper-studio-sustain:focused_row)"
 			},
 			"actionIds": [],
 			"feedbackIds": [],
@@ -3810,14 +3810,14 @@
 			"id": "fb_playing_row",
 			"name": "Playing row",
 			"style": {
-				"text": "PLAY ROW\\n$(northworks-sustain:playing_row)",
+				"text": "PLAY ROW\\n$(dipper-studio-sustain:playing_row)",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "accent",
 				"caption": "PLAY ROW",
-				"value": "$(northworks-sustain:playing_row)"
+				"value": "$(dipper-studio-sustain:playing_row)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3830,14 +3830,14 @@
 			"id": "fb_start_advances",
 			"name": "Start advances",
 			"style": {
-				"text": "ADVANCE\\n$(northworks-sustain:start_advances)",
+				"text": "ADVANCE\\n$(dipper-studio-sustain:start_advances)",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "accent",
 				"caption": "ADVANCE",
-				"value": "$(northworks-sustain:start_advances)"
+				"value": "$(dipper-studio-sustain:start_advances)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3950,14 +3950,14 @@
 			"id": "fb_level_click",
 			"name": "Click level",
 			"style": {
-				"text": "CLICK\\n$(northworks-sustain:gain_click) dB",
+				"text": "CLICK\\n$(dipper-studio-sustain:gain_click) dB",
 				"size": "14",
 				"color": 6076634,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "click",
 				"caption": "CLICK",
-				"value": "$(northworks-sustain:gain_click) dB"
+				"value": "$(dipper-studio-sustain:gain_click) dB"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3970,14 +3970,14 @@
 			"id": "fb_level_pad",
 			"name": "Pad level",
 			"style": {
-				"text": "PAD\\n$(northworks-sustain:gain_pad) dB",
+				"text": "PAD\\n$(dipper-studio-sustain:gain_pad) dB",
 				"size": "14",
 				"color": 10004202,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "pad",
 				"caption": "PAD",
-				"value": "$(northworks-sustain:gain_pad) dB"
+				"value": "$(dipper-studio-sustain:gain_pad) dB"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -3990,14 +3990,14 @@
 			"id": "fb_level_master",
 			"name": "Master level",
 			"style": {
-				"text": "MASTER\\n$(northworks-sustain:gain_master) dB",
+				"text": "MASTER\\n$(dipper-studio-sustain:gain_master) dB",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
 				"caption": "MASTER",
-				"value": "$(northworks-sustain:gain_master) dB"
+				"value": "$(dipper-studio-sustain:gain_master) dB"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -4010,14 +4010,14 @@
 			"id": "fb_level_tracks",
 			"name": "Tracks level",
 			"style": {
-				"text": "TRACKS\\n$(northworks-sustain:gain_tracks) dB",
+				"text": "TRACKS\\n$(dipper-studio-sustain:gain_tracks) dB",
 				"size": "14",
 				"color": 13342158,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "tracks",
 				"caption": "TRACKS",
-				"value": "$(northworks-sustain:gain_tracks) dB"
+				"value": "$(dipper-studio-sustain:gain_tracks) dB"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -4030,14 +4030,14 @@
 			"id": "fb_level_guide",
 			"name": "Guide level",
 			"style": {
-				"text": "GUIDE\\n$(northworks-sustain:gain_guide) dB",
+				"text": "GUIDE\\n$(dipper-studio-sustain:gain_guide) dB",
 				"size": "14",
 				"color": 13342158,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "tracks",
 				"caption": "GUIDE",
-				"value": "$(northworks-sustain:gain_guide) dB"
+				"value": "$(dipper-studio-sustain:gain_guide) dB"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -4070,14 +4070,14 @@
 			"id": "fb_view",
 			"name": "Current view",
 			"style": {
-				"text": "VIEW\\n$(northworks-sustain:view_label)",
+				"text": "VIEW\\n$(dipper-studio-sustain:view_label)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
 				"caption": "VIEW",
-				"value": "$(northworks-sustain:view_label)"
+				"value": "$(dipper-studio-sustain:view_label)"
 			},
 			"actionIds": [],
 			"feedbackIds": [],
@@ -4088,14 +4088,14 @@
 			"id": "fb_mixer_open",
 			"name": "Mixer panel",
 			"style": {
-				"text": "MIXER\\n$(northworks-sustain:mixer_open)",
+				"text": "MIXER\\n$(dipper-studio-sustain:mixer_open)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
 				"caption": "MIXER",
-				"value": "$(northworks-sustain:mixer_open)"
+				"value": "$(dipper-studio-sustain:mixer_open)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -4108,14 +4108,14 @@
 			"id": "fb_sidepane_open",
 			"name": "Side pane",
 			"style": {
-				"text": "SIDE PANE\\n$(northworks-sustain:sidepane_open)",
+				"text": "SIDE PANE\\n$(dipper-studio-sustain:sidepane_open)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
 				"caption": "SIDE PANE",
-				"value": "$(northworks-sustain:sidepane_open)"
+				"value": "$(dipper-studio-sustain:sidepane_open)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -4128,14 +4128,14 @@
 			"id": "fb_midi_inputs",
 			"name": "MIDI inputs",
 			"style": {
-				"text": "MIDI IN\\n$(northworks-sustain:midi_inputs)",
+				"text": "MIDI IN\\n$(dipper-studio-sustain:midi_inputs)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
 				"caption": "MIDI IN",
-				"value": "$(northworks-sustain:midi_inputs)"
+				"value": "$(dipper-studio-sustain:midi_inputs)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -4148,14 +4148,14 @@
 			"id": "fb_midi_outputs",
 			"name": "MIDI outputs",
 			"style": {
-				"text": "MIDI OUT\\n$(northworks-sustain:midi_outputs)",
+				"text": "MIDI OUT\\n$(dipper-studio-sustain:midi_outputs)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
 				"caption": "MIDI OUT",
-				"value": "$(northworks-sustain:midi_outputs)"
+				"value": "$(dipper-studio-sustain:midi_outputs)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -4168,14 +4168,14 @@
 			"id": "fb_midi_in_count",
 			"name": "MIDI input count",
 			"style": {
-				"text": "MIDI IN\\n$(northworks-sustain:midi_in_count)",
+				"text": "MIDI IN\\n$(dipper-studio-sustain:midi_in_count)",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "accent",
 				"caption": "MIDI IN",
-				"value": "$(northworks-sustain:midi_in_count)"
+				"value": "$(dipper-studio-sustain:midi_in_count)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -4188,14 +4188,14 @@
 			"id": "fb_midi_out_count",
 			"name": "MIDI output count",
 			"style": {
-				"text": "MIDI OUT\\n$(northworks-sustain:midi_out_count)",
+				"text": "MIDI OUT\\n$(dipper-studio-sustain:midi_out_count)",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "accent",
 				"caption": "MIDI OUT",
-				"value": "$(northworks-sustain:midi_out_count)"
+				"value": "$(dipper-studio-sustain:midi_out_count)"
 			},
 			"actionIds": [],
 			"feedbackIds": [
@@ -4208,14 +4208,14 @@
 			"id": "fb_midi_last_sent",
 			"name": "MIDI last sent",
 			"style": {
-				"text": "$(northworks-sustain:midi_last_patch)\\n$(northworks-sustain:midi_last_message)",
+				"text": "$(dipper-studio-sustain:midi_last_patch)\\n$(dipper-studio-sustain:midi_last_message)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
-				"caption": "$(northworks-sustain:midi_last_patch)",
-				"value": "$(northworks-sustain:midi_last_message)"
+				"caption": "$(dipper-studio-sustain:midi_last_patch)",
+				"value": "$(dipper-studio-sustain:midi_last_message)"
 			},
 			"actionIds": [],
 			"feedbackIds": [],
@@ -4226,14 +4226,14 @@
 			"id": "fb_subscriber_count",
 			"name": "OSC subscribers",
 			"style": {
-				"text": "OSC CLIENTS\\n$(northworks-sustain:subscriber_count)",
+				"text": "OSC CLIENTS\\n$(dipper-studio-sustain:subscriber_count)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
 				"caption": "OSC CLIENTS",
-				"value": "$(northworks-sustain:subscriber_count)"
+				"value": "$(dipper-studio-sustain:subscriber_count)"
 			},
 			"actionIds": [],
 			"feedbackIds": [],
@@ -4244,15 +4244,15 @@
 			"id": "fb_api_ok",
 			"name": "sustain connection",
 			"style": {
-				"text": "SUSTAIN\\n$(northworks-sustain:sustain_version)\\nAPI $(northworks-sustain:api_version)",
+				"text": "SUSTAIN\\n$(dipper-studio-sustain:sustain_version)\\nAPI $(dipper-studio-sustain:api_version)",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "accent",
 				"caption": "SUSTAIN",
-				"value": "$(northworks-sustain:sustain_version)",
-				"sub": "API $(northworks-sustain:api_version)"
+				"value": "$(dipper-studio-sustain:sustain_version)",
+				"sub": "API $(dipper-studio-sustain:api_version)"
 			},
 			"actionIds": [],
 			"feedbackIds": [],
@@ -4263,15 +4263,15 @@
 			"id": "fbx_pad_pending_commit",
 			"name": "Pad pending → commit",
 			"style": {
-				"text": "PENDING\\n$(northworks-sustain:pad_pending)\\n▶ $(northworks-sustain:pad_sounding)",
+				"text": "PENDING\\n$(dipper-studio-sustain:pad_pending)\\n▶ $(dipper-studio-sustain:pad_sounding)",
 				"size": "14",
 				"color": 10004202,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "pad",
 				"caption": "PENDING",
-				"value": "$(northworks-sustain:pad_pending)",
-				"sub": "▶ $(northworks-sustain:pad_sounding)"
+				"value": "$(dipper-studio-sustain:pad_pending)",
+				"sub": "▶ $(dipper-studio-sustain:pad_sounding)"
 			},
 			"actionIds": [
 				"pad_commit"
@@ -4286,14 +4286,14 @@
 			"id": "fbx_pad_sounding_toggle",
 			"name": "Pad sounding → Play/Stop",
 			"style": {
-				"text": "PAD\\n$(northworks-sustain:pad_sounding)\\n▶",
+				"text": "PAD\\n$(dipper-studio-sustain:pad_sounding)\\n▶",
 				"size": "14",
 				"color": 10004202,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "pad",
 				"caption": "PAD",
-				"value": "$(northworks-sustain:pad_sounding)",
+				"value": "$(dipper-studio-sustain:pad_sounding)",
 				"sub": "▶"
 			},
 			"actionIds": [
@@ -4309,15 +4309,15 @@
 			"id": "fbx_section_cursor_commit",
 			"name": "Focused section → commit",
 			"style": {
-				"text": "FOCUS\\n$(northworks-sustain:section_cursor_label)\\nnow $(northworks-sustain:section_current_label)",
+				"text": "FOCUS\\n$(dipper-studio-sustain:section_cursor_label)\\nnow $(dipper-studio-sustain:section_current_label)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
 				"caption": "FOCUS",
-				"value": "$(northworks-sustain:section_cursor_label)",
-				"sub": "now $(northworks-sustain:section_current_label)"
+				"value": "$(dipper-studio-sustain:section_cursor_label)",
+				"sub": "now $(dipper-studio-sustain:section_current_label)"
 			},
 			"actionIds": [
 				"section_commit"
@@ -4332,15 +4332,15 @@
 			"id": "fbx_focused_song_section_commit",
 			"name": "Focused song · section → commit",
 			"style": {
-				"text": "$(northworks-sustain:song_title)\\n$(northworks-sustain:section_cursor_label)\\n▶ $(northworks-sustain:playing_title) · $(northworks-sustain:section_current_label)",
+				"text": "$(dipper-studio-sustain:song_title)\\n$(dipper-studio-sustain:section_cursor_label)\\n▶ $(dipper-studio-sustain:playing_title) · $(dipper-studio-sustain:section_current_label)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
-				"caption": "$(northworks-sustain:song_title)",
-				"value": "$(northworks-sustain:section_cursor_label)",
-				"sub": "▶ $(northworks-sustain:playing_title) · $(northworks-sustain:section_current_label)"
+				"caption": "$(dipper-studio-sustain:song_title)",
+				"value": "$(dipper-studio-sustain:section_cursor_label)",
+				"sub": "▶ $(dipper-studio-sustain:playing_title) · $(dipper-studio-sustain:section_current_label)"
 			},
 			"actionIds": [
 				"section_commit"
@@ -4356,14 +4356,14 @@
 			"id": "fbx_section_current_cue",
 			"name": "Current section → cue again",
 			"style": {
-				"text": "SECTION\\n$(northworks-sustain:section_current_label)",
+				"text": "SECTION\\n$(dipper-studio-sustain:section_current_label)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
 				"caption": "SECTION",
-				"value": "$(northworks-sustain:section_current_label)"
+				"value": "$(dipper-studio-sustain:section_current_label)"
 			},
 			"actionIds": [
 				"section_cue_index"
@@ -4379,15 +4379,15 @@
 			"id": "fbx_focused_song_start",
 			"name": "Focused song → Start",
 			"style": {
-				"text": "SONG $(northworks-sustain:song_index)\\n$(northworks-sustain:song_title)\\n$(northworks-sustain:song_bpm_sig)",
+				"text": "SONG $(dipper-studio-sustain:song_index)\\n$(dipper-studio-sustain:song_title)\\n$(dipper-studio-sustain:song_bpm_sig)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
-				"caption": "SONG $(northworks-sustain:song_index)",
-				"value": "$(northworks-sustain:song_title)",
-				"sub": "$(northworks-sustain:song_bpm_sig)"
+				"caption": "SONG $(dipper-studio-sustain:song_index)",
+				"value": "$(dipper-studio-sustain:song_title)",
+				"sub": "$(dipper-studio-sustain:song_bpm_sig)"
 			},
 			"actionIds": [
 				"transport_start"
@@ -4403,15 +4403,15 @@
 			"id": "fbx_playing_song_stop",
 			"name": "Playing song → Stop",
 			"style": {
-				"text": "PLAYING\\n$(northworks-sustain:playing_title)\\n$(northworks-sustain:playing_bpm_sig)",
+				"text": "PLAYING\\n$(dipper-studio-sustain:playing_title)\\n$(dipper-studio-sustain:playing_bpm_sig)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
 				"caption": "PLAYING",
-				"value": "$(northworks-sustain:playing_title)",
-				"sub": "$(northworks-sustain:playing_bpm_sig)"
+				"value": "$(dipper-studio-sustain:playing_title)",
+				"sub": "$(dipper-studio-sustain:playing_bpm_sig)"
 			},
 			"actionIds": [
 				"transport_stop"
@@ -4426,14 +4426,14 @@
 			"id": "fbx_click_play_stop",
 			"name": "Click BPM → Play/Stop",
 			"style": {
-				"text": "CLICK\\n$(northworks-sustain:click_bpm)\\nBPM",
+				"text": "CLICK\\n$(dipper-studio-sustain:click_bpm)\\nBPM",
 				"size": "14",
 				"color": 6076634,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "click",
 				"caption": "CLICK",
-				"value": "$(northworks-sustain:click_bpm)",
+				"value": "$(dipper-studio-sustain:click_bpm)",
 				"sub": "BPM"
 			},
 			"actionIds": [
@@ -4449,14 +4449,14 @@
 			"id": "fbx_loop",
 			"name": "Loop section → toggle",
 			"style": {
-				"text": "LOOP\\n$(northworks-sustain:section_current_label)",
+				"text": "LOOP\\n$(dipper-studio-sustain:section_current_label)",
 				"size": "14",
 				"color": 13342158,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "tracks",
 				"caption": "LOOP",
-				"value": "$(northworks-sustain:section_current_label)"
+				"value": "$(dipper-studio-sustain:section_current_label)"
 			},
 			"actionIds": [
 				"loop_toggle"
@@ -4471,15 +4471,15 @@
 			"id": "fbx_queue",
 			"name": "Cued section → Queue",
 			"style": {
-				"text": "QUEUE\\n$(northworks-sustain:section_cued_label)\\n$(northworks-sustain:jump_countdown)",
+				"text": "QUEUE\\n$(dipper-studio-sustain:section_cued_label)\\n$(dipper-studio-sustain:jump_countdown)",
 				"size": "14",
 				"color": 10004202,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "pad",
 				"caption": "QUEUE",
-				"value": "$(northworks-sustain:section_cued_label)",
-				"sub": "$(northworks-sustain:jump_countdown)"
+				"value": "$(dipper-studio-sustain:section_cued_label)",
+				"sub": "$(dipper-studio-sustain:jump_countdown)"
 			},
 			"actionIds": [
 				"jump_section"
@@ -4494,15 +4494,15 @@
 			"id": "fbx_jump_alt",
 			"name": "Second Jump → fire",
 			"style": {
-				"text": "$(northworks-sustain:jump_alt_label)\\n$(northworks-sustain:section_cued_label)\\n$(northworks-sustain:jump_countdown)",
+				"text": "$(dipper-studio-sustain:jump_alt_label)\\n$(dipper-studio-sustain:section_cued_label)\\n$(dipper-studio-sustain:jump_countdown)",
 				"size": "14",
 				"color": 4765054,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "accent",
-				"caption": "$(northworks-sustain:jump_alt_label)",
-				"value": "$(northworks-sustain:section_cued_label)",
-				"sub": "$(northworks-sustain:jump_countdown)"
+				"caption": "$(dipper-studio-sustain:jump_alt_label)",
+				"value": "$(dipper-studio-sustain:section_cued_label)",
+				"sub": "$(dipper-studio-sustain:jump_countdown)"
 			},
 			"actionIds": [
 				"jump_alt_fire"
@@ -4518,14 +4518,14 @@
 			"id": "fbx_view_cycle",
 			"name": "View → next",
 			"style": {
-				"text": "VIEW\\n$(northworks-sustain:view_label)",
+				"text": "VIEW\\n$(dipper-studio-sustain:view_label)",
 				"size": "14",
 				"color": 16053492,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "neutral",
 				"caption": "VIEW",
-				"value": "$(northworks-sustain:view_label)"
+				"value": "$(dipper-studio-sustain:view_label)"
 			},
 			"actionIds": [
 				"view_next"
@@ -4538,14 +4538,14 @@
 			"id": "fbx_accents",
 			"name": "Accents → toggle",
 			"style": {
-				"text": "ACCENTS\\n$(northworks-sustain:accents)",
+				"text": "ACCENTS\\n$(dipper-studio-sustain:accents)",
 				"size": "14",
 				"color": 6076634,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "click",
 				"caption": "ACCENTS",
-				"value": "$(northworks-sustain:accents)"
+				"value": "$(dipper-studio-sustain:accents)"
 			},
 			"actionIds": [
 				"accents_toggle"
@@ -4560,15 +4560,15 @@
 			"id": "fbx_tempo_tap",
 			"name": "Click BPM → tap",
 			"style": {
-				"text": "TAP\\n$(northworks-sustain:click_bpm)\\n$(northworks-sustain:song_sig)",
+				"text": "TAP\\n$(dipper-studio-sustain:click_bpm)\\n$(dipper-studio-sustain:song_sig)",
 				"size": "14",
 				"color": 6076634,
 				"bgcolor": 1644825,
 				"kind": "display",
 				"hue": "click",
 				"caption": "TAP",
-				"value": "$(northworks-sustain:click_bpm)",
-				"sub": "$(northworks-sustain:song_sig)"
+				"value": "$(dipper-studio-sustain:click_bpm)",
+				"sub": "$(dipper-studio-sustain:song_sig)"
 			},
 			"actionIds": [
 				"tempo_tap"

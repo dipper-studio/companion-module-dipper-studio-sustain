@@ -1,6 +1,6 @@
-# companion-module-northworks-sustain
+# companion-module-dipper-studio-sustain
 
-Bitfocus Companion module for [sustain](https://sustainapp.music) (Northworks).
+Bitfocus Companion module for [sustain](https://sustainapp.music) (Dipper Studio).
 Pure OSC client over TCP + SLIP; PIN auth; status subscribe.
 
 Contract with the desktop app: sustain’s `docs/osc-api.md` (apiVersion 1).
@@ -100,7 +100,7 @@ them. Prefer updating a skill in `.agents/skills/` only.
 
 Sustain-specific skills (design, TanStack DB, Supabase, desktop perf/night/UI
 tests, Sentry triage, device images) are included so the same toolkit is
-available across Northworks repos; only use them when the task actually needs
+available across Dipper Studio repos; only use them when the task actually needs
 them. Generic craft skills (`grill-me`, `grill-with-docs`, `tdd`,
 `pragmatic-programmer`, `update-package`, `minify-tests`, `ux-heuristics`)
 apply here as elsewhere.

@@ -1,14 +1,14 @@
 {
 	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
 	"type": "connection",
-	"id": "northworks-sustain",
-	"name": "northworks-sustain",
+	"id": "dipper-studio-sustain",
+	"name": "dipper-studio-sustain",
 	"shortname": "sustain",
 	"description": "Control sustain live setlists over OSC (TCP + PIN)",
 	"version": "0.0.0",
 	"license": "MIT",
-	"repository": "git+https://github.com/northworks-as/companion-module-northworks-sustain.git",
-	"bugs": "https://github.com/northworks-as/companion-module-northworks-sustain/issues",
+	"repository": "git+https://github.com/dipper-studio/companion-module-dipper-studio-sustain.git",
+	"bugs": "https://github.com/dipper-studio/companion-module-dipper-studio-sustain/issues",
 	"maintainers": [
 		{
 			"name": "John Ravndal",
@@ -22,7 +22,7 @@
 		"entrypoint": "../dist/main.js"
 	},
 	"legacyIds": [],
-	"manufacturer": "Northworks",
+	"manufacturer": "Dipper Studio",
 	"products": ["sustain"],
 	"keywords": ["sustain", "osc", "setlist", "live", "stream deck"]
 }

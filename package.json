@@ -1,5 +1,5 @@
 {
-	"name": "companion-module-northworks-sustain",
+	"name": "companion-module-dipper-studio-sustain",
 	"version": "0.1.3",
 	"main": "dist/main.js",
 	"type": "module",
@@ -21,7 +21,7 @@
 	"license": "MIT",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/northworks-as/companion-module-northworks-sustain.git"
+		"url": "git+https://github.com/dipper-studio/companion-module-dipper-studio-sustain.git"
 	},
 	"engines": {
 		"node": "^26",

@@ -1,13 +1,13 @@
-# companion-module-northworks-sustain
+# companion-module-dipper-studio-sustain
 
-Bitfocus Companion module for [sustain](https://sustainapp.music) (Northworks).
+Bitfocus Companion module for [sustain](https://sustainapp.music) (Dipper Studio).
 
 Requires **Companion 5.1+** (layered presets, gauges, rotary/LCD).
 
 Talks to the desktop app over **OSC remote control** — TCP + SLIP, PIN auth,
 status subscribe. Contract: sustain’s `docs/osc-api.md` (apiVersion 1).
 
-This repo is the Northworks-owned module. A Bitfocus catalog listing
+This repo is the Dipper Studio module for sustain. A Bitfocus catalog listing
 (`bitfocus/companion-module-…`) is a later step.
 
 **Before changing actions / feedbacks / variables / presets or connection

@@ -1,6 +1,6 @@
 import { MODULE_ID, type Hue, type IconName, type IconRef, type PresetFeedbackRef, type PresetState } from '../types.js'
 
-/** `$(northworks-sustain:<id>)` */
+/** `$(dipper-studio-sustain:<id>)` */
 export function v(id: string): string {
 	return `$(${MODULE_ID}:${id})`
 }

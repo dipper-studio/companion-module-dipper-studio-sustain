@@ -17,7 +17,7 @@ describe('buildCatalog', () => {
 	it('uses schemaVersion 1, module id and Companion 5.1', () => {
 		const cat = buildCatalog('1.2.3')
 		expect(cat.schemaVersion).toBe(1)
-		expect(cat.moduleId).toBe('northworks-sustain')
+		expect(cat.moduleId).toBe('dipper-studio-sustain')
 		expect(cat.moduleVersion).toBe('1.2.3')
 		expect(cat.minCompanionVersion).toBe('5.1.0')
 	})
@@ -200,6 +200,6 @@ describe('preset tables', () => {
 	it('module variables referenced in look text exist', () => {
 		const ids = new Set(VARIABLE_DEFS.map((v) => v.id))
 		const text = JSON.stringify(PRESET_DEFS)
-		for (const m of text.matchAll(/\$\(northworks-sustain:([a-z0-9_]+)\)/g)) expect(ids.has(m[1]), m[1]).toBe(true)
+		for (const m of text.matchAll(/\$\(dipper-studio-sustain:([a-z0-9_]+)\)/g)) expect(ids.has(m[1]), m[1]).toBe(true)
 	})
 })

@@ -1,7 +1,7 @@
 /** Catalog shapes — keep aligned with sustain `packages/companion-catalog` schemaVersion 1. */
 
 export const CATALOG_SCHEMA_VERSION = 1 as const
-export const MODULE_ID = 'northworks-sustain' as const
+export const MODULE_ID = 'dipper-studio-sustain' as const
 export const MIN_COMPANION_VERSION = '5.1.0' as const
 
 export type CatalogGroup = 'transport' | 'song' | 'pad' | 'click' | 'mixer' | 'tracks' | 'view' | 'session'
