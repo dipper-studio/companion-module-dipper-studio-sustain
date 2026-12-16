@@ -9,7 +9,7 @@ Requires **Companion 5.1 or newer** (layered presets, gauges, rotary/LCD).
 
 1. In sustain, enable the `oscRemote` feature flag and turn on **Settings → OSC → Remote control**.
 2. Note the listen port (default **53100**) and PIN.
-3. In Companion, add **Northworks: sustain**.
+3. In Companion, add **Dipper Studio: sustain**.
 4. Set **Host** to the machine running sustain (LAN address from Settings), **Port**, and **PIN**.
 5. Save — the module connects over **TCP** (SLIP-framed OSC), authenticates, and subscribes for status.
 

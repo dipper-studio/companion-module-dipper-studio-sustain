@@ -67,19 +67,19 @@ describe('buildPresets', () => {
 		const YELLOW = 0xf5a524
 
 		// Tempo nudge updates click.bpm, not song.bpm — same live var as tap / fb_click_bpm.
-		expect(textOf('rotary_tempo', 'value')).toBe('$(northworks-sustain:click_bpm)')
-		expect(textOf('tap', 'value')).toBe('$(northworks-sustain:click_bpm)')
+		expect(textOf('rotary_tempo', 'value')).toBe('$(dipper-studio-sustain:click_bpm)')
+		expect(textOf('tap', 'value')).toBe('$(dipper-studio-sustain:click_bpm)')
 		// Browse dial (1 col): section layout by default; song-big when cursor inactive.
-		expect(textOf('rotary_browse', 'caption')).toBe('$(northworks-sustain:song_title)')
-		expect(textOf('rotary_browse', 'value')).toBe('$(northworks-sustain:section_cursor_label)')
+		expect(textOf('rotary_browse', 'caption')).toBe('$(dipper-studio-sustain:song_title)')
+		expect(textOf('rotary_browse', 'value')).toBe('$(dipper-studio-sustain:section_cursor_label)')
 		expect(textOf('rotary_browse', 'sub')).toBe(
-			'▶ $(northworks-sustain:playing_title) · $(northworks-sustain:section_current_label)',
+			'▶ $(dipper-studio-sustain:playing_title) · $(dipper-studio-sustain:section_current_label)',
 		)
 		const songBig = layered('rotary_browse').feedbacks.find(
 			(f) =>
 				f.feedbackId === 'section_cursor_active' &&
 				f.isInverted &&
-				f.styleOverrides.some((o) => o.elementId === 'value' && o.override === '$(northworks-sustain:song_title)'),
+				f.styleOverrides.some((o) => o.elementId === 'value' && o.override === '$(dipper-studio-sustain:song_title)'),
 		)
 		expect(songBig).toBeTruthy()
 		expect(hasBorder('rotary_browse', REC)).toBe(true)
@@ -102,10 +102,10 @@ describe('buildPresets', () => {
 		expect(layered('rotary_browse').feedbacks.some((f) => f.feedbackId === 'section_cursor_is_cued')).toBe(false)
 
 		// Browse dial (2 col): idle default = focused song | section (neutral, not red).
-		expect(textOf('rotary_browse_2col', 'left_caption')).toBe('SONG $(northworks-sustain:song_index)')
-		expect(textOf('rotary_browse_2col', 'left_value')).toBe('$(northworks-sustain:song_title)')
+		expect(textOf('rotary_browse_2col', 'left_caption')).toBe('SONG $(dipper-studio-sustain:song_index)')
+		expect(textOf('rotary_browse_2col', 'left_value')).toBe('$(dipper-studio-sustain:song_title)')
 		expect(textOf('rotary_browse_2col', 'right_caption')).toBe('SECTION')
-		expect(textOf('rotary_browse_2col', 'right_value')).toBe('$(northworks-sustain:section_cursor_label)')
+		expect(textOf('rotary_browse_2col', 'right_value')).toBe('$(dipper-studio-sustain:section_cursor_label)')
 		expect(borderOf('rotary_browse_2col', 'frame_left')).not.toBe(REC)
 		expect(layered('rotary_browse_2col').elements.some((e) => e.id === 'frame_right')).toBe(true)
 		// Playing + current section: red-left current / focus-right (section chrome).
@@ -128,12 +128,12 @@ describe('buildPresets', () => {
 		expect(playingWithSection).toBeTruthy()
 		expect(
 			playingWithSection?.styleOverrides.some(
-				(o) => o.elementId === 'left_value' && o.override === '$(northworks-sustain:section_current_label)',
+				(o) => o.elementId === 'left_value' && o.override === '$(dipper-studio-sustain:section_current_label)',
 			),
 		).toBe(true)
 		expect(
 			playingWithSection?.styleOverrides.some(
-				(o) => o.elementId === 'right_caption' && o.override === '$(northworks-sustain:song_title)',
+				(o) => o.elementId === 'right_caption' && o.override === '$(dipper-studio-sustain:song_title)',
 			),
 		).toBe(true)
 		// Playing + no labelled current section (no tracks / empty chrome): both titles stay large.
@@ -144,12 +144,12 @@ describe('buildPresets', () => {
 		).toBe(true)
 		expect(
 			playingNoSection?.styleOverrides.some(
-				(o) => o.elementId === 'left_value' && o.override === '$(northworks-sustain:playing_title)',
+				(o) => o.elementId === 'left_value' && o.override === '$(dipper-studio-sustain:playing_title)',
 			),
 		).toBe(true)
 		expect(
 			playingNoSection?.styleOverrides.some(
-				(o) => o.elementId === 'right_value' && o.override === '$(northworks-sustain:song_title)',
+				(o) => o.elementId === 'right_value' && o.override === '$(dipper-studio-sustain:song_title)',
 			),
 		).toBe(true)
 		// Section layout and no-section layout are mutually gated on section_current_active.
@@ -187,7 +187,7 @@ describe('buildPresets', () => {
 		expect(layered('rotary_song').feedbacks.some((f) => f.feedbackId === 'playing' && !('children' in f))).toBe(false)
 
 		// Pad dial: ▶ sounding + PLAYING caption while running; white focus when pending differs.
-		expect(textOf('rotary_pad', 'sub')).toBe('▶ $(northworks-sustain:pad_sounding)')
+		expect(textOf('rotary_pad', 'sub')).toBe('▶ $(dipper-studio-sustain:pad_sounding)')
 		const padPlaying = layered('rotary_pad').feedbacks.find(
 			(f) => f.feedbackId === 'pad_running' && f.styleOverrides.some((o) => o.elementProperty === 'text'),
 		)
@@ -205,7 +205,7 @@ describe('buildPresets', () => {
 		expect(gauge && 'value' in gauge ? gauge.value : undefined).toEqual({
 			isExpression: true,
 			// Coerce + fall back to floor: Companion getNumber defaults failures to 0 (= full bar).
-			value: '($(northworks-sustain:level_tracks) ?? -60) + 0',
+			value: '($(dipper-studio-sustain:level_tracks) ?? -60) + 0',
 		})
 	})
 
