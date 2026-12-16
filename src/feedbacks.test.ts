@@ -23,6 +23,17 @@ describe('feedbackValue', () => {
 		expect(feedbackValue(EMPTY_STATE, def('playing'))).toBe(false)
 	})
 
+	it('reads click.running and pad.running for play-button feedbacks', () => {
+		expect(feedbackValue(EMPTY_STATE, def('click_running'))).toBe(false)
+		expect(feedbackValue(EMPTY_STATE, def('pad_running'))).toBe(false)
+		expect(feedbackValue(withState({ click: { running: true } }), def('click_running'))).toBe(true)
+		expect(feedbackValue(withState({ pad: { running: true } }), def('pad_running'))).toBe(true)
+		expect(feedbacksForTopics(['click'])).toEqual(expect.arrayContaining(['click_running', 'accents']))
+		expect(feedbacksForTopics(['pad'])).toEqual(
+			expect.arrayContaining(['pad_running', 'pad_pending_differs', 'pad_key_sounding', 'pad_key_pending']),
+		)
+	})
+
 	it('treats arrays as truthy only when non-empty', () => {
 		expect(feedbackValue(EMPTY_STATE, def('midi_inputs_any'))).toBe(false)
 		const state = withState({ midi: { inputs: [{ id: 'a', name: 'Pad', open: true }] } })

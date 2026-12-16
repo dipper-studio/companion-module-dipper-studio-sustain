@@ -14,7 +14,7 @@ export const CLICK_PRESETS: PresetDef[] = [
 			hue: 'click',
 			label: 'Click',
 			icon: icon('play_arrow', 'click'),
-			alt: { icon: icon('stop', 'click') },
+			alt: { icon: icon('stop', 'click'), label: 'Stop' },
 		},
 		press: [{ actionId: 'click_toggle' }],
 		feedbacks: [fb('click_running', 'running')],
