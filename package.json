@@ -21,7 +21,7 @@
 	"license": "MIT",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/dipper-studio/companion-module-northworks-sustain.git"
+		"url": "git+https://github.com/dipper-studio/companion-module-dipper-studio-sustain.git"
 	},
 	"engines": {
 		"node": "^26",

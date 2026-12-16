@@ -7,8 +7,8 @@
 	"description": "Control sustain live setlists over OSC (TCP + PIN)",
 	"version": "0.0.0",
 	"license": "MIT",
-	"repository": "git+https://github.com/dipper-studio/companion-module-northworks-sustain.git",
-	"bugs": "https://github.com/dipper-studio/companion-module-northworks-sustain/issues",
+	"repository": "git+https://github.com/dipper-studio/companion-module-dipper-studio-sustain.git",
+	"bugs": "https://github.com/dipper-studio/companion-module-dipper-studio-sustain/issues",
 	"maintainers": [
 		{
 			"name": "John Ravndal",
