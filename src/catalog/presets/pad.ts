@@ -68,7 +68,7 @@ export const PAD_PRESETS: PresetDef[] = [
 			hue: 'pad',
 			label: 'Pad',
 			icon: icon('play_arrow', 'pad'),
-			alt: { icon: icon('stop', 'pad') },
+			alt: { icon: icon('stop', 'pad'), label: 'Stop' },
 		},
 		press: [{ actionId: 'pad_toggle' }],
 		feedbacks: [fb('pad_running', 'running')],

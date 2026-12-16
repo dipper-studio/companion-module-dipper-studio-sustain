@@ -243,6 +243,11 @@ export function stateOverrides(look: Look, state: PresetState, hue: Hue = look.h
 			break
 		case 'running':
 			for (const f of frames) out.push(o(f, 'color', wash(hue)), o(f, 'borderColor', activeEdge(hue)))
+			// Prefer swapping the primary icon's PNG (reliable style override) and keep
+			// icon_alt enable/disable as a belt-and-suspenders for older preset copies.
+			if (look.kind === 'button' && look.alt?.icon && has('icon')) {
+				out.push(o('icon', 'base64Image', iconData(look.alt.icon)))
+			}
 			if (has('icon_alt')) out.push(o('icon', 'enabled', false), o('icon_alt', 'enabled', true))
 			if (look.kind === 'button' && look.alt?.label) out.push(o('label', 'text', look.alt.label))
 			break

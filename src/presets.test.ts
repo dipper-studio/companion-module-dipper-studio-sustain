@@ -200,6 +200,29 @@ describe('buildPresets', () => {
 		)
 	})
 
+	it('click/pad play presets light and swap Play→Stop while running', () => {
+		for (const [id, feedbackId] of [
+			['click_play_stop', 'click_running'],
+			['pad_play_stop', 'pad_running'],
+		] as const) {
+			const p = layered(id)
+			expect(p.steps[0].down[0]?.actionId).toMatch(/_toggle$/)
+			const fb = p.feedbacks.find((f) => f.feedbackId === feedbackId)
+			expect(fb, id).toBeTruthy()
+			const props = new Map(fb!.styleOverrides.map((o) => [`${o.elementId}.${o.elementProperty}`, o.override]))
+			expect(props.has('frame.color'), id).toBe(true)
+			expect(props.has('frame.borderColor'), id).toBe(true)
+			expect(props.get('icon.enabled')).toBe(false)
+			expect(props.get('icon_alt.enabled')).toBe(true)
+			expect(props.get('label.text')).toBe('Stop')
+			const stopPng = props.get('icon.base64Image')
+			expect(typeof stopPng === 'string' && stopPng.startsWith('data:image/png;base64,')).toBe(true)
+			const play = p.elements.find((e) => e.id === 'icon' && e.type === 'image')
+			const playPng = play && 'base64Image' in play ? play.base64Image : null
+			expect(stopPng).not.toBe(playPng)
+		}
+	})
+
 	it('meters read dB variables through a gauge expression', () => {
 		const gauge = layered('mute_tracks').elements.find((e) => e.type === 'gauge')
 		expect(gauge && 'value' in gauge ? gauge.value : undefined).toEqual({
