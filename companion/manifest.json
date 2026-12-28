@@ -2,7 +2,7 @@
 	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
 	"type": "connection",
 	"id": "dipper-studio-sustain",
-	"name": "dipper-studio-sustain",
+	"name": "Dipper Studio sustain",
 	"shortname": "sustain",
 	"description": "Control sustain live setlists over OSC (TCP + PIN)",
 	"version": "0.0.0",
@@ -24,5 +24,5 @@
 	"legacyIds": [],
 	"manufacturer": "Dipper Studio",
 	"products": ["sustain"],
-	"keywords": ["sustain", "osc", "setlist", "live", "stream deck"]
+	"keywords": ["osc", "setlist", "live", "stream deck"]
 }

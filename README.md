@@ -7,8 +7,20 @@ Requires **Companion 5.1+** (layered presets, gauges, rotary/LCD).
 Talks to the desktop app over **OSC remote control** — TCP + SLIP, PIN auth,
 status subscribe. Contract: sustain’s `docs/osc-api.md` (apiVersion 1).
 
-This repo is the Dipper Studio module for sustain. A Bitfocus catalog listing
-(`bitfocus/companion-module-…`) is a later step.
+This repo is the Dipper Studio module for sustain. It is **not** listed in the
+Companion connection catalog yet.
+
+### Bitfocus listing checklist
+
+Listing is not done. A maintainer still has to:
+
+1. Live-test the module on Companion 5.1+ against a running sustain (TCP, PIN, reconnect, presets).
+2. Request a Bitfocus repository for manufacturer-product `dipper-studio-sustain` (Developer Portal + Slack `#module-development`).
+3. Push this module to that Bitfocus repo, keeping id, HELP, MIT licence, and workflows.
+4. Publish a tagged GitHub release with the packaged `.tgz` on the Bitfocus repo.
+5. Submit that version in the Developer Portal and wait for volunteer review.
+
+Do not treat a GitHub release on `dipper-studio/companion-module-dipper-studio-sustain` as a catalog listing.
 
 **Before changing actions / feedbacks / variables / presets or connection
 behaviour, read [`docs/handoff.md`](docs/handoff.md)** — definitions here own
@@ -66,5 +78,5 @@ src/
   feedbacks.ts boolean feedbacks
   variables.ts status variables
   presets.ts   Stream Deck starters
-  config.ts    host / port / PIN
+  config.ts    host / port / PIN (PIN is a secret)
 ```

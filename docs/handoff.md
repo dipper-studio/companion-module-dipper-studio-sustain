@@ -77,6 +77,9 @@ On every TCP connect (including reconnect): `/sustain/connect` +
 `/sustain/subscribe` + `/sustain/version`. Status surfaces `bad-pin` /
 `locked`. Warns when `apiVersion !== 1`. Connection and version also feed the
 module-local `session` block (`connected`, `api_version`, `api_ok`).
+PIN lives in Companion secrets (`secret-text`); an upgrade copies any legacy
+`config.pin` into secrets. Outbound OSC addresses are checked at runtime
+against `KNOWN_OSC_ADDRESS_SET`.
 
 Variables update diff-only and feedbacks re-check only for changed topics —
 `levels` arrives at up to 10 Hz.
@@ -84,7 +87,7 @@ Variables update diff-only and feedbacks re-check only for changed topics —
 ## Tests
 
 ```bash
-yarn test   # OSC round-trip, state, catalog + preset tables, osc-args, feedbacks, variables, layered render
+yarn test   # OSC round-trip, client TCP session, state, catalog + preset tables, osc-args, feedbacks, variables, layered render
 ```
 
 ## Release

@@ -58,6 +58,7 @@ format unless asked.
 Add/keep unit coverage for:
 
 - OSC encode/decode round-trip (`src/osc.ts`)
+- TCP connect / PIN auth / subscribe / reconnect / bad PIN (`src/client.ts`)
 - Status topic merge (`src/state.ts` `mergeTopic`)
 - Catalog generator once it exists (stable output; preset → action/feedback ids)
 

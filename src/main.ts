@@ -1,6 +1,6 @@
 import { InstanceBase, InstanceStatus, type SomeCompanionConfigField } from '@companion-module/base'
 import { SustainClient } from './client.js'
-import { GetConfigFields, type ModuleConfig } from './config.js'
+import { GetConfigFields, type ModuleConfig, type ModuleSecrets } from './config.js'
 import { UpdateActions, type ActionsSchema, type PendingValues } from './actions.js'
 import { MIDI_FLASH_MS, UpdateFeedbacks, feedbacksForTopics, type FeedbacksSchema } from './feedbacks.js'
 import { latestMidi } from './format.js'
@@ -11,7 +11,7 @@ import { EMPTY_STATE, changedTopics, type SustainState } from './state.js'
 
 export type ModuleSchema = {
 	config: ModuleConfig
-	secrets: undefined
+	secrets: ModuleSecrets
 	actions: ActionsSchema
 	feedbacks: FeedbacksSchema
 	variables: VariablesSchema
@@ -21,6 +21,7 @@ export { UpgradeScripts }
 
 export default class ModuleInstance extends InstanceBase<ModuleSchema> {
 	config!: ModuleConfig
+	secrets: ModuleSecrets = { pin: '' }
 	client: SustainClient | null = null
 	state: SustainState = structuredClone(EMPTY_STATE)
 	/** Values relative actions just sent, until sustain echoes them. */
@@ -34,8 +35,9 @@ export default class ModuleInstance extends InstanceBase<ModuleSchema> {
 		super(internal)
 	}
 
-	async init(config: ModuleConfig): Promise<void> {
+	async init(config: ModuleConfig, _isFirstInit: boolean, secrets: ModuleSecrets): Promise<void> {
 		this.config = config
+		this.secrets = secrets ?? { pin: '' }
 		this.updateActions()
 		this.updateFeedbacks()
 		this.updatePresets()
@@ -51,8 +53,9 @@ export default class ModuleInstance extends InstanceBase<ModuleSchema> {
 		this.midiFlashTimer = null
 	}
 
-	async configUpdated(config: ModuleConfig): Promise<void> {
+	async configUpdated(config: ModuleConfig, secrets: ModuleSecrets): Promise<void> {
 		this.config = config
+		this.secrets = secrets ?? { pin: '' }
 		await this.startClient()
 	}
 
@@ -81,7 +84,7 @@ export default class ModuleInstance extends InstanceBase<ModuleSchema> {
 		this.client = null
 
 		const host = this.config.host?.trim()
-		const pin = this.config.pin?.trim()
+		const pin = this.secrets.pin?.trim()
 		const port = this.config.port || 53100
 
 		if (!host || !pin) {
