@@ -9,11 +9,18 @@ Requires **Companion 5.1 or newer** (layered presets, gauges, rotary/LCD).
 
 1. In sustain, enable the `oscRemote` feature flag and turn on **Settings → OSC → Remote control**.
 2. Note the listen port (default **53100**) and PIN.
-3. In Companion, add **Dipper Studio: sustain**.
+3. In Companion, add **Dipper Studio sustain**.
 4. Set **Host** to the machine running sustain (LAN address from Settings), **Port**, and **PIN**.
 5. Save — the module connects over **TCP** (SLIP-framed OSC), authenticates, and subscribes for status.
 
 Prefer TCP: status pushes (`/sustain/update/…`) only arrive on subscribed TCP clients.
+
+### Troubleshooting
+
+- **Companion 5.1+** — older Companion will not show layered presets, gauges, or Stream Deck+ rotary/LCD correctly. Upgrade Companion before using this module.
+- **Bad PIN** — the PIN must match sustain Settings → OSC. Re-enter it in the connection config; it is stored as a secret, not in the exported connection JSON.
+- **PIN locked** — too many failed PIN attempts. Wait for sustain to unlock, then check the PIN and save the connection again.
+- **Cannot connect / TCP errors** — confirm Remote control is on, Host is the sustain machine’s LAN address (not a stale IP), Port matches Settings (default 53100), and nothing on the network is blocking TCP. Restart the connection after fixing host or port.
 
 ### Presets
 

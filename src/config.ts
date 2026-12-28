@@ -3,6 +3,9 @@ import { Regex, type SomeCompanionConfigField } from '@companion-module/base'
 export type ModuleConfig = {
 	host: string
 	port: number
+}
+
+export type ModuleSecrets = {
 	pin: string
 }
 
@@ -34,7 +37,7 @@ export function GetConfigFields(): SomeCompanionConfigField[] {
 			default: 53100,
 		},
 		{
-			type: 'textinput',
+			type: 'secret-text',
 			id: 'pin',
 			label: 'PIN',
 			width: 4,

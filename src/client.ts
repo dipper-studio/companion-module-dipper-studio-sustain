@@ -1,5 +1,6 @@
 import { EventEmitter } from 'node:events'
 import { InstanceStatus, TCPHelper } from '@companion-module/base'
+import { KNOWN_OSC_ADDRESS_SET } from './catalog/constants.js'
 import { decodeOscMessage, encodeOscMessage, SlipDecoder, slipEncode, type OscArg } from './osc.js'
 import { EMPTY_STATE, mergeTopic, type SustainState } from './state.js'
 
@@ -87,6 +88,9 @@ export class SustainClient extends EventEmitter {
 	}
 
 	async send(address: string, args: readonly OscArg[] | readonly unknown[] = []): Promise<void> {
+		if (!KNOWN_OSC_ADDRESS_SET.has(address)) {
+			throw new Error(`Refusing unknown OSC address ${address} (not on the allow-list)`)
+		}
 		if (!this.tcp?.isConnected) {
 			this.emit('log', 'warn', `Not connected; drop ${address}`)
 			return
